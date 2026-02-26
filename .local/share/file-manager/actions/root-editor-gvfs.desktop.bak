@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Action
+Name[de]=Oeffnen mit Root-Rechten
+Name[es]=Editar como root
+Name[fr]=Modifier en tant que root
+Name[pt]=Editar como root
+Name[ru]=Редактировать как root
+Icon=dialog-password
+Profiles=profile-zero;
+
+[X-Action-Profile profile-zero]
+SelectionCount==1
+MimeTypes=text/plain;
+Exec=featherpad admin://%f
+Name=Default profile

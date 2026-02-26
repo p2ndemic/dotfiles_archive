@@ -1,0 +1,230 @@
+// Download JSON schema and save into $HOME/.config/fastfetch/
+// curl -sSLo $HOME/.config/fastfetch/fastfetch_schema.json https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json
+{
+  "$schema": "file://$HOME/.config/fastfetch/fastfetch_schema.json",
+  "logo": {
+    "type": "builtin",
+    "source": "arch",
+    "color": {
+      "1": "cyan",
+      "2": "white"
+    },
+    "padding": {
+      "top": 3,
+      "left": 7,
+      "right": 7
+    },
+    "position": "left",
+  },
+  "display": {
+    //"separator":  " --➤ ",
+    //"separator":  " •➤ ",
+    //"separator":  " → ",
+    //"separator":  " ⇒ ",
+    //"separator":  " ➔ ",
+    //"separator":  " ➜ ",
+    //"separator":  " ⟶ ",
+    //"separator":  " >> ",
+    //"separator":  " ▶ ",
+    //"separator":  " ▸ ",
+    //"separator":  " →➤ ",
+    //"separator":  " •→ ",
+    //"separator":  " •⇒ ",
+    //"separator":  " ➤ ",
+    //"separator":  " 🔹➤ ",
+    //"separator":  " ✦➤ ",
+    //"separator":  " •••➤ ",
+    //"separator":  " ⮕ ",
+    //"separator":  " →→ ",
+    //"separator":  " ➟ ",
+    //"separator":  " ⤑ ",
+    //"separator":  "  ⋗ ",
+    "separator": "\u001b[1;36m  ⋗ \u001b[0m",
+    //"separator":  " ⇨ ",
+    //"separator":  " ⥤ ",
+    //"separator":  " ➞ ",
+    //"separator":  " ➠ ",
+    //"separator":  " ✱➤ ",
+    //"separator":  " ✧➤ ",
+    //"separator":  " ••➤ ",
+    //"separator":  " ●➤ ",
+    //"separator":  " ⊳ ",
+    //"separator":  " ➤➤ ",
+    //"separator":  " ‣ ",
+    //"separator":  " ► ",
+    //"separator":  " ➤→ ",
+    //"separator":  " 🔸→ ",
+    //"separator":  " ➡ ",
+    //"separator":  " ↠ ",
+    //"separator":  " ↦ ",
+    //"separator":  " ➲ ",
+    //"separator":  " ➩ ",
+    //"separator":  " ➪ ",
+    //"separator":  " ➳ ",
+    //"separator":  " ➛ ",
+    //"separator":  " ⇾ ",
+    //"separator":  " ↪ ",
+    //"separator":  " ➝ ",
+    //"separator":  " ↣ ",
+    //"separator":  " ⇢ ",
+    //"separator":  " ➭ ",
+    //"separator":  " ➮ ",
+    //"separator":  " ↬ ",
+    //"separator":  " ⇛ ",
+    //"separator":  " ➥ ",
+    //"separator":  " ↝ ",
+    //"separator":  " ⇝ ",
+    //"separator":  " ➦ ",
+    //"separator":  " ↘ ",
+    //"separator":  " ↗ ",
+    //"separator":  " ⇖ ",
+    //"separator":  " ⇗ ",
+    //"separator":  " ➯ ",
+    //"separator":  " : ",
+    //"separator": "\u001b[1;30m : \u001b[0m", // Bright black (dark gray)
+    //"separator": "\u001b[1;31m : \u001b[0m", // Bright red
+    //"separator": "\u001b[1;32m : \u001b[0m", // Bright green
+    //"separator": "\u001b[1;33m : \u001b[0m", // Bright yellow
+    //"separator": "\u001b[1;34m : \u001b[0m", // Bright blue
+    //"separator": "\u001b[1;35m : \u001b[0m", // Bright magenta
+    //"separator": "\u001b[1;36m : \u001b[0m", // Bright cyan
+    //"separator": "\u001b[1;37m : \u001b[0m", // Bright white
+    "color": "cyan"
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "┌──────────────────────────────────────────┐"
+    },
+    {
+      "type": "chassis",
+      "key": "  󱗃",
+      "format": "{1} {2} {3}",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "host",
+      "key": "  ",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "os",
+      "key": "  󰣇",
+      "format": "{2}",
+      "keyColor": "blue"
+    },
+    {
+      "type": "kernel",
+      "key": "  ",
+      "format": "{2}",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "packages",
+      "key": "  󰏖",
+      "keyColor": "green"
+    },
+    {
+      "type": "shell",
+      "key": "  ",
+      "keyColor": "red"
+    },
+    {
+      "type": "de",
+      "key": "  󰧨",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "wm",
+      "key": "  󱂬",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "terminal",
+      "key": "  ",
+      "keyColor": "blue"
+    },
+    {
+      "type": "terminalfont",
+      "key": "  󰙩",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "custom",
+      "format": "└──────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "title",
+      "key": "  ",
+      "format": "{6} {7} {8}",
+      "keyColor": "white"
+    },
+    {
+      "type": "custom",
+      "format": "┌──────────────────────────────────────────┐"
+    },
+    {
+      "type": "display",
+      "key": "  󰍹",
+      "format": "{1}x{2} @ {3}Hz [{7}]",
+      "keyColor": "green"
+    },
+    {
+      "type": "cpu",
+      "format": "{1} @ {7}",
+      "key": "  ",
+      "keyColor": "red"
+    },
+    {
+      "type": "gpu",
+      "format": "{1} {2} @ {12} [{6}]",
+      "key": "  󰢮",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "gpu",
+      "format": "{3}",
+      "key": "  󰎗",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "disk",
+      "key": "  ",
+      "folders": "/",
+      "keyColor": "blue"
+    },
+    {
+      "type": "memory",
+      "key": "  󰘚",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "swap",
+      //"format": "{1} used",
+      "key": "  󰑤",
+      "keyColor": "green"
+    },
+    {
+      "type": "localip",
+      "key": "  󰩟",
+      "keyColor": "red"
+    },
+    {
+      "type": "battery",
+      "format": "{4} [{5}]",
+      "key": "  ",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "custom",
+      "format": "└──────────────────────────────────────────┘"
+    },
+    {
+      "type": "colors",
+      "paddingLeft": 2,
+      "symbol": "circle"
+    },
+    "break"
+  ]
+}
